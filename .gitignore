@@ -1,0 +1,15 @@
+# Secrets - never commit these
+.env
+.env.local
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# ChromaDB local data (regenerated automatically on first run)
+chroma_db/
+
+# OS/editor junk
+.DS_Store
+.vscode/
